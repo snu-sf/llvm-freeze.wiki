@@ -1,3 +1,7 @@
+# lang ref
+http://llvm.org/docs/LangRef.html#poison-values
+
+
 # ag "poison" -G .cpp
 
 (omitted memory sanitizer's poison/unpoison)
