@@ -74,7 +74,7 @@ I think it can be replaced by Undef or something, it does not matter at all.
         // inbounds, then the result of the GEP is a poison value and we can
         // delete it and all uses.
 ~~~
-
+We may need to set gep inbound's semantics when it is out of bound as UB, or we may change this optimization
 
 
 
