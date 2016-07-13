@@ -5,9 +5,8 @@ I think it is better to find the motivation and actual use of it, rather than ar
 
 # ag "poison" -G .cpp
 
-(omitted memory sanitizer's poison/unpoison)
+(omitted memory sanitizer's poison/unpoison, and use of poison as an English word, not the "poison value")
 
-- lib/Analysis/LazyValueInfo.cpp
 - lib/Analysis/ValueTracking.cpp
 - lib/Analysis/ScalarEvolution.cpp
 - lib/CodeGen/SelectionDAG/StatepointLowering.cpp
