@@ -5,6 +5,12 @@ http://llvm.org/docs/LangRef.html#poison-values
 It seems it is self-inconsistent... (When does the UB occur?)
 I think it is better to find the motivation and actual use of it, rather than articulating this document.
 
+- When poison occur?
+  + [GEP with inbounds](http://llvm.org/docs/LangRef.html#getelementptr-instruction)
+  + [Add](http://llvm.org/docs/LangRef.html#add-instruction), sub, mul, udiv, sdiv, shl, lshr, ashr
+
+nuw and nsw stand for “No Unsigned Wrap” and “No Signed Wrap”, respectively. If the nuw and/or nsw keywords are present, the result value of the add is a poison value if unsigned and/or signed overflow, respectively, occurs.
+
 # ag "poison" -G .cpp
 
 (omitted memory sanitizer's poison/unpoison, 
