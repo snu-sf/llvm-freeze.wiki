@@ -5,14 +5,17 @@ I think it is better to find the motivation and actual use of it, rather than ar
 
 # ag "poison" -G .cpp
 
-(omitted memory sanitizer's poison/unpoison, and use of poison as an English word, not the "poison value")
+(omitted memory sanitizer's poison/unpoison, 
+
+and use of poison as an English word, not the "poison value")
 
 - lib/Analysis/ValueTracking.cpp
+  + Just helper functions.
   + propagatesFullPoison => Used only ONCE in ScalarEvolution.cpp
   + getGuaranteedNonFullPoisonOp => Used in the below function (isKnownNotFullPoison)
   + isKnownNotFullPoison => Used in ScalarEvolution.cpp, SeparateConstOffsetFromGEP.cpp
 
-- lib/Analysis/ScalarEvolution.cpp
+- **lib/Analysis/ScalarEvolution.cpp**
   + I think this is the main purpose...
 
 - lib/CodeGen/SelectionDAG/StatepointLowering.cpp
@@ -34,7 +37,7 @@ When this condition is false
 I think it can be replaced by Undef or something, it does not matter at all.
 
 - lib/Transforms/Scalar/BDCE.cpp
-  + Here too. It only appears in comment, and it seems it can be replaced by undef.
+  + Here too. It only appears in comment, and it seems it can be replaced by Undef.
 ~~~
       // FIXME: In theory we could substitute undef here instead of zero.
       // This should be reconsidered once we settle on the semantics of
