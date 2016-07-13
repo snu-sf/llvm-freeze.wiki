@@ -1,6 +1,7 @@
 # lang ref
 http://llvm.org/docs/LangRef.html#poison-values
-
+It seems it is self-inconsistent... (When does the UB occur?)
+I think it is better to find the motivation and actual use of it, rather than articulating this document.
 
 # ag "poison" -G .cpp
 
