@@ -1,1 +1,1 @@
-Welcome to the llvm-freeze wiki!
+Goto [Experimental Results] (https://github.com/snu-sf/llvm-freeze/wiki/Experimental-Results)
