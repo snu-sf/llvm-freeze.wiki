@@ -3,9 +3,10 @@
 Environment : Intel Core i7 CPU 870 @ 2.93GHz, 8GB RAM			
 
 #### SPEC2006, Compilation time : 
-- Aug. 25 : https://docs.google.com/spreadsheets/d/1U0mBLphZYkA1PDdYb9FU757vO83lBxub5o_KSJDTV-0/edit?usp=sharing
+- ~~Aug. 25~~ : https://docs.google.com/spreadsheets/d/1U0mBLphZYkA1PDdYb9FU757vO83lBxub5o_KSJDTV-0/edit?usp=sharing
     - First estimation of compilation time ; One trial (two more trials are needed)
 - Aug. 26 : https://docs.google.com/spreadsheets/d/101zC2gxvV-SPql5cwQfJkcdlBediWtlibYRb7madQP4/edit?usp=sharing
+    - Ran with DEBUG ; Need RELEASE
 
 #### SPEC2006, Running time : 
 - Aug. 25 : https://docs.google.com/spreadsheets/d/1tXm4XUPcwER_gypb6UR1yd8Rx-SyzclIwlStXrHaI-k/edit?usp=sharing
@@ -18,10 +19,11 @@ Environment : Intel Core i7 CPU 870 @ 2.93GHz, 8GB RAM
 Environment : Intel Core i5-6600 CPU @ 3.30GHz, 8GB RAM							
 
 #### SPEC2006, Compilation time : 
-- Aug. 25 : https://docs.google.com/spreadsheets/d/1UWLBr4hTOvSxeqSknPfLGR8cavMShpZIvg_t_3DQyiE/edit?usp=sharing
+- ~~Aug. 25~~ : https://docs.google.com/spreadsheets/d/1UWLBr4hTOvSxeqSknPfLGR8cavMShpZIvg_t_3DQyiE/edit?usp=sharing
     - First estimation of compilation time ; One trial (two more trials are needed)
 - Aug. 26 : https://docs.google.com/spreadsheets/d/1QbGGZBOrSfwW0_NCEz3_DI_Q6ycXoHwhjYxr1zH94zQ/edit?usp=sharing
     - 403.gcc
+    - Ran with DEBUG ; Need RELEASE
 
 #### SPEC2006, Running time : 
 - Aug. 25 : https://docs.google.com/spreadsheets/d/1Wn7X7gupXXBzK4LhAdpdajjk6Zx1aiJKbEV1J8kEuFQ/edit?usp=sharing
