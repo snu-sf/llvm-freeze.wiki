@@ -11,6 +11,8 @@ Environment : Intel Core i7 CPU 870 @ 2.93GHz, 8GB RAM
 #### SPEC2006, Running time : 
 - Aug. 25 : https://docs.google.com/spreadsheets/d/1tXm4XUPcwER_gypb6UR1yd8Rx-SyzclIwlStXrHaI-k/edit?usp=sharing
     - `conservative-select` updated
+- Aug. 29 : https://docs.google.com/spreadsheets/d/1y4aWJOLJjZxOeOQYqdzYQto3dANY2S6DUABjBd0bZnM/edit?usp=sharing
+    - `codegen` updated
 
 ----
 
@@ -28,3 +30,5 @@ Environment : Intel Core i5-6600 CPU @ 3.30GHz, 8GB RAM
 #### SPEC2006, Running time : 
 - Aug. 25 : https://docs.google.com/spreadsheets/d/1Wn7X7gupXXBzK4LhAdpdajjk6Zx1aiJKbEV1J8kEuFQ/edit?usp=sharing
     - `conservative-select` updated
+- Aug. 29 : https://docs.google.com/spreadsheets/d/19Z5tAwMEyiTrD0vZQGp3bEbgZLo7kxWdM9HfQvSGZ_c/edit?usp=sharing
+    - `codegen` updated
