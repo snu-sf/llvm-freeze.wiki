@@ -1,6 +1,9 @@
 ### 1. freeze1 server
 
-Environment : Intel Core i7 CPU 870 @ 2.93GHz, 8GB RAM			
+Environment : 
+- Hardware : Intel Core i7 CPU 870 @ 2.93GHz, 8GB RAM
+- OS : Ubuntu 16.04.1 LTS
+- `uname -a` : `Linux ubuntu-freeze1 4.4.0-31-generic #50-Ubuntu SMP Wed Jul 13 00:07:12 UTC 2016 x86_64 x86_64 x86_64 GNU/Linux`
 
 #### Single File Benchmark, Compilation time : 
 - Sep. 1 : https://docs.google.com/spreadsheets/d/14SaX4J41tLn3ucEtk28pJDA0d5vsdvos804KSO961LQ/edit?usp=sharing
@@ -26,7 +29,10 @@ Environment : Intel Core i7 CPU 870 @ 2.93GHz, 8GB RAM
 
 ### 2. freeze2 server 
 
-Environment : Intel Core i5-6600 CPU @ 3.30GHz, 8GB RAM							
+Environment : 
+- Hardware : Intel Core i5-6600 CPU @ 3.30GHz, 8GB RAM							
+- OS : Ubuntu 16.04.1 LTS
+- `uname -a` : `Linux ubuntu-freeze2 4.4.0-31-generic #50-Ubuntu SMP Wed Jul 13 00:07:12 UTC 2016 x86_64 x86_64 x86_64 GNU/Linux`
 
 #### Single File Benchmark, Compilation time : 
 - Sep. 1 : https://docs.google.com/spreadsheets/d/1kvHzIgpX7_QSgbh34oC4aJwJksHogLqNodA2POJoawo/edit?usp=sharing
