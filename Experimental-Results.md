@@ -2,6 +2,10 @@
 
 Environment : Intel Core i7 CPU 870 @ 2.93GHz, 8GB RAM			
 
+#### Single File Benchmark, Compilation time : 
+- Sep. 1 : https://docs.google.com/spreadsheets/d/14SaX4J41tLn3ucEtk28pJDA0d5vsdvos804KSO961LQ/edit?usp=sharing
+    - There's no gzip.c here due to compilation error
+
 #### SPEC2006, Compilation time : 
 - ~~Aug. 25~~ : https://docs.google.com/spreadsheets/d/1U0mBLphZYkA1PDdYb9FU757vO83lBxub5o_KSJDTV-0/edit?usp=sharing
     - First estimation of compilation time ; One trial (two more trials are needed)
@@ -19,6 +23,10 @@ Environment : Intel Core i7 CPU 870 @ 2.93GHz, 8GB RAM
 ### 2. freeze2 server 
 
 Environment : Intel Core i5-6600 CPU @ 3.30GHz, 8GB RAM							
+
+#### Single File Benchmark, Compilation time : 
+- Sep. 1 : https://docs.google.com/spreadsheets/d/1kvHzIgpX7_QSgbh34oC4aJwJksHogLqNodA2POJoawo/edit?usp=sharing
+    - There's no gzip.c here due to compilation error
 
 #### SPEC2006, Compilation time : 
 - ~~Aug. 25~~ : https://docs.google.com/spreadsheets/d/1UWLBr4hTOvSxeqSknPfLGR8cavMShpZIvg_t_3DQyiE/edit?usp=sharing
