@@ -4,14 +4,19 @@ Environment :
 - Hardware : Intel Core i7 CPU 870 @ 2.93GHz, 8GB RAM
 - OS : Ubuntu 16.04.1 LTS
 - `uname -a` : `Linux ubuntu-freeze1 4.4.0-31-generic #50-Ubuntu SMP Wed Jul 13 00:07:12 UTC 2016 x86_64 x86_64 x86_64 GNU/Linux`
+- Linux ASLR disabled, HyperThreading disabled, no Ubuntu GUI
 
 #### Single File Benchmark, Compilation time : 
 - Sep. 1 : https://docs.google.com/spreadsheets/d/14SaX4J41tLn3ucEtk28pJDA0d5vsdvos804KSO961LQ/edit?usp=sharing
-    - There's no gzip.c here due to compilation error
+    - There's no `gzip.c` here due to compilation error
+- Sep. 3 : https://docs.google.com/spreadsheets/d/1H1s3vOXSllqx3qnAPoXatFUW6dHwdrGVRe_5lAy9IgU/edit?usp=sharing
+    - `gzip.c` added
 
 #### Single File Benchmark, Compiler Memory Footprint : 
 - Sep. 1 : https://docs.google.com/spreadsheets/d/1QG3kZGafmA52WaKIYt8r4iKlnAA-eP_cg3nArwnVD_E/edit?usp=sharing
-    - There's no gzip.c here due to compilation error
+    - There's no `gzip.c` here due to compilation error
+- Sep. 3 : https://docs.google.com/spreadsheets/d/1xh-AaaGzbaQFzWp8zdpDR5TL-p86gG9IS8NMDaRC_DY/edit?usp=sharing
+    - `gzip.c` added
 
 #### SPEC2006, Compilation time : 
 - ~~Aug. 25~~ : https://docs.google.com/spreadsheets/d/1U0mBLphZYkA1PDdYb9FU757vO83lBxub5o_KSJDTV-0/edit?usp=sharing
@@ -33,14 +38,19 @@ Environment :
 - Hardware : Intel Core i5-6600 CPU @ 3.30GHz, 8GB RAM							
 - OS : Ubuntu 16.04.1 LTS
 - `uname -a` : `Linux ubuntu-freeze2 4.4.0-31-generic #50-Ubuntu SMP Wed Jul 13 00:07:12 UTC 2016 x86_64 x86_64 x86_64 GNU/Linux`
+- Linux ASLR disabled, HyperThreading disabled, no Ubuntu GUI
 
 #### Single File Benchmark, Compilation time : 
 - Sep. 1 : https://docs.google.com/spreadsheets/d/1kvHzIgpX7_QSgbh34oC4aJwJksHogLqNodA2POJoawo/edit?usp=sharing
-    - There's no gzip.c here due to compilation error
+    - There's no `gzip.c` here due to compilation error
+- Sep. 3 : https://docs.google.com/spreadsheets/d/10bzOgIVCqW3eVzh9lsPioXV6mpew_DKFjIhyG5Ds5aE/edit?usp=sharing
+    - `gzip.c` added
 
 #### Single File Benchmark, Compiler Memory Footprint : 
 - Sep. 1 : https://docs.google.com/spreadsheets/d/18IPJ4WY57eyVrb2wMqJtuVIrMu654PiR0IFabdVMqX4/edit?usp=sharing
-    - There's no gzip.c here due to compilation error
+    - There's no `gzip.c` here due to compilation error
+- Sep. 3 : https://docs.google.com/spreadsheets/d/1FWu-jqcrx2jmPoLMDijM_bbW3DG4rONqFBHQpStdCsc/edit?usp=sharing
+    - `gzip.c` added
 
 #### SPEC2006, Compilation time : 
 - ~~Aug. 25~~ : https://docs.google.com/spreadsheets/d/1UWLBr4hTOvSxeqSknPfLGR8cavMShpZIvg_t_3DQyiE/edit?usp=sharing
