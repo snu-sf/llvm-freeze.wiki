@@ -1,6 +1,13 @@
+### 0. Benchmarks
+
+- SPEC2006 : Use C/C++ benchmarks (400.perlbench , 401.bzip2, 403.gcc, 429.mcf, 445.gobmk, 456.hmmer, 458.sjeng, 462.libquantum, 464.h264ref, 471.omnetpp, 473.astar, 483.xalancbmk, 433.milc, 444.namd, 447.dealII, 450.soplex, 453.povray, 470.lbm, 482.sphinx3)
+- Single File Benchmark : 
+    - sqlite3 : //sqlite.org/2016/sqlite-amalgamation-3140100.zip
+    - bzip2, gzip, oggenc, gcc : http://people.csail.mit.edu/smcc/projects/single-file-programs/ , 
+
 ### 1. freeze1 server
 
-Environment : 
+#### Environment : 
 - Hardware : Intel Core i7 CPU 870 @ 2.93GHz, 8GB RAM
 - OS : Ubuntu 16.04.1 LTS
 - `uname -a` : `Linux ubuntu-freeze1 4.4.0-31-generic #50-Ubuntu SMP Wed Jul 13 00:07:12 UTC 2016 x86_64 x86_64 x86_64 GNU/Linux`
@@ -18,6 +25,9 @@ Environment :
 - Sep. 3 : https://docs.google.com/spreadsheets/d/1xh-AaaGzbaQFzWp8zdpDR5TL-p86gG9IS8NMDaRC_DY/edit?usp=sharing
     - `gzip.c` added
 
+#### Single File Benchmark, Object File Size : 
+- Sep. 6 : https://docs.google.com/spreadsheets/d/1QfNRInKdQ3PooP6k4F1bYZTdFl88Af9wzlc1GebnVvo/edit?usp=sharing
+
 #### SPEC2006, Compilation time : 
 - ~~Aug. 25~~ : https://docs.google.com/spreadsheets/d/1U0mBLphZYkA1PDdYb9FU757vO83lBxub5o_KSJDTV-0/edit?usp=sharing
     - First estimation of compilation time ; One trial (two more trials are needed)
@@ -34,7 +44,7 @@ Environment :
 
 ### 2. freeze2 server 
 
-Environment : 
+#### Environment : 
 - Hardware : Intel Core i5-6600 CPU @ 3.30GHz, 8GB RAM							
 - OS : Ubuntu 16.04.1 LTS
 - `uname -a` : `Linux ubuntu-freeze2 4.4.0-31-generic #50-Ubuntu SMP Wed Jul 13 00:07:12 UTC 2016 x86_64 x86_64 x86_64 GNU/Linux`
@@ -51,6 +61,9 @@ Environment :
     - There's no `gzip.c` here due to compilation error
 - Sep. 3 : https://docs.google.com/spreadsheets/d/1FWu-jqcrx2jmPoLMDijM_bbW3DG4rONqFBHQpStdCsc/edit?usp=sharing
     - `gzip.c` added
+
+#### Single File Benchmark, Object File Size : 
+- Sep. 6 : https://docs.google.com/spreadsheets/d/1fxZHy7R5QiPuQ_QcDcFqxk_baMXRtGcKdG4RRGQYmOo/edit?usp=sharing
 
 #### SPEC2006, Compilation time : 
 - ~~Aug. 25~~ : https://docs.google.com/spreadsheets/d/1UWLBr4hTOvSxeqSknPfLGR8cavMShpZIvg_t_3DQyiE/edit?usp=sharing
