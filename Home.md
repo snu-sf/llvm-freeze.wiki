@@ -1,4 +1,7 @@
-Why `undef` is not something like a hidden numerical number
+Why `undef` now must be non-bitwise concept?
+- It's because we want to remove `poison` and use `undef` instead.
+
+Why `undef` is not something like a hidden numerical number?
 - Optimization `x < x + 1 ==> true`
     - if `x + 1` overflows, this will be `undef`
     - if `undef` is interpreted as a hidden value within range -2^31 ~ (2^31 - 1), this never can be true
