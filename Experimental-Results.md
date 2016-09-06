@@ -2,8 +2,8 @@
 
 - SPEC2006 : Use C/C++ benchmarks (400.perlbench , 401.bzip2, 403.gcc, 429.mcf, 445.gobmk, 456.hmmer, 458.sjeng, 462.libquantum, 464.h264ref, 471.omnetpp, 473.astar, 483.xalancbmk, 433.milc, 444.namd, 447.dealII, 450.soplex, 453.povray, 470.lbm, 482.sphinx3)
 - Single File Benchmark : 
-    - sqlite3 : //sqlite.org/2016/sqlite-amalgamation-3140100.zip
-    - bzip2, gzip, oggenc, gcc : http://people.csail.mit.edu/smcc/projects/single-file-programs/ , 
+    - sqlite3 : http://sqlite.org/2016/sqlite-amalgamation-3140100.zip
+    - bzip2, gzip, oggenc, gcc : http://people.csail.mit.edu/smcc/projects/single-file-programs/
 
 ### 1. freeze1 server
 
