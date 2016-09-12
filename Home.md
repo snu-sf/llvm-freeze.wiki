@@ -15,6 +15,9 @@ Why `undef` is not something like a hidden numerical number?
     - `a = x + 3 | b = y + 3, c = phi(a, b)  ==> a = x + 3 | b = y + 3, t = phi(x, y), c = t + 3`
     - If `x + 3` and `t + 3` overflows in tgt, they must be 'identical undefined value'(otherwise refinement does not hold). However, it is hard to find out 'equivalent classes' of undefined values.
 
+`or i1 undef, 1`?
+- Must be `undef` because our `undef` embraces the meaning of `poison`
+
 #### Experimental Results
 
 Goto [Experimental Results] (https://github.com/snu-sf/llvm-freeze/wiki/Experimental-Results)
