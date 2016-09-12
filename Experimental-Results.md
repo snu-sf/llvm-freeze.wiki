@@ -18,15 +18,25 @@
     - There's no `gzip.c` here due to compilation error
 - Sep. 3 : https://docs.google.com/spreadsheets/d/1H1s3vOXSllqx3qnAPoXatFUW6dHwdrGVRe_5lAy9IgU/edit?usp=sharing
     - `gzip.c` added
+- Sep. 12 : https://drive.google.com/open?id=1Y4l4NxRJQlvukNmhHvCQcB1ns6CxtdqCPuXhkadQDZA
+    - `SelDag(FREEZE->CopyFromReg+CopyToReg)` added
+    - `LU(Loop Unswitching only)` added
 
 #### Single File Benchmark, Compiler Memory Footprint : 
 - Sep. 1 : https://docs.google.com/spreadsheets/d/1QG3kZGafmA52WaKIYt8r4iKlnAA-eP_cg3nArwnVD_E/edit?usp=sharing
     - There's no `gzip.c` here due to compilation error
 - Sep. 3 : https://docs.google.com/spreadsheets/d/1xh-AaaGzbaQFzWp8zdpDR5TL-p86gG9IS8NMDaRC_DY/edit?usp=sharing
     - `gzip.c` added
+- Sep. 12 : https://drive.google.com/open?id=1_v7Oh4GvcnDOZpz_OALXKEIiskklUbUj5mlKdR0NKHk
+    - `SelDag(FREEZE->CopyFromReg+CopyToReg)` added
+    - `LU(Loop Unswitching only)` added
+    - I think this result is somewhat abnormal.. I'll rerun other branches again (base, LU+select, ...)
 
 #### Single File Benchmark, Object File Size : 
 - Sep. 6 : https://docs.google.com/spreadsheets/d/1QfNRInKdQ3PooP6k4F1bYZTdFl88Af9wzlc1GebnVvo/edit?usp=sharing
+- Sep. 12 : https://drive.google.com/open?id=17gNdQw9PyLRAtyup0RB_sLAtGWRkDJVBuDOFjKqySgM
+    - `SelDag(FREEZE->CopyFromReg+CopyToReg)` added
+    - `LU(Loop Unswitching only)` added
 
 #### SPEC2006, Compilation time : 
 - ~~Aug. 25~~ : https://docs.google.com/spreadsheets/d/1U0mBLphZYkA1PDdYb9FU757vO83lBxub5o_KSJDTV-0/edit?usp=sharing
@@ -39,6 +49,9 @@
     - `conservative-select` updated
 - Aug. 29 : https://docs.google.com/spreadsheets/d/1y4aWJOLJjZxOeOQYqdzYQto3dANY2S6DUABjBd0bZnM/edit?usp=sharing
     - `codegen` updated
+- Sep. 12 : https://drive.google.com/open?id=11kA4uNJtKfjRFxt461lFCc_1DXFxOHamXxFGxX9FnmE
+    - `SelDag(FREEZE->CopyFromReg+CopyToReg)` added
+    - `LU(Loop Unswitching only)` added
 
 ----
 
@@ -55,12 +68,18 @@
     - There's no `gzip.c` here due to compilation error
 - Sep. 3 : https://docs.google.com/spreadsheets/d/10bzOgIVCqW3eVzh9lsPioXV6mpew_DKFjIhyG5Ds5aE/edit?usp=sharing
     - `gzip.c` added
+- Sep. 10 : https://drive.google.com/open?id=1-pmFmQPDLsM6vdu7B_OzXvZJ9i_DnozkJ8BfVI_3D1o
+    - `SelDag(FREEZE->CopyFromReg+CopyToReg)` added
+    - `LU(Loop Unswitching only)` added
 
 #### Single File Benchmark, Compiler Memory Footprint : 
 - Sep. 1 : https://docs.google.com/spreadsheets/d/18IPJ4WY57eyVrb2wMqJtuVIrMu654PiR0IFabdVMqX4/edit?usp=sharing
     - There's no `gzip.c` here due to compilation error
 - Sep. 3 : https://docs.google.com/spreadsheets/d/1FWu-jqcrx2jmPoLMDijM_bbW3DG4rONqFBHQpStdCsc/edit?usp=sharing
     - `gzip.c` added
+- Sep. 10 : https://drive.google.com/open?id=1Kfn4xbLLQN6vf3T3dxtLpkxHgsGD2qM6l5wgPs_8PSg
+    - `SelDag(FREEZE->CopyFromReg+CopyToReg)` added
+    - `LU(Loop Unswitching only)` added
 
 #### Single File Benchmark, Object File Size : 
 - Sep. 6 : https://docs.google.com/spreadsheets/d/1fxZHy7R5QiPuQ_QcDcFqxk_baMXRtGcKdG4RRGQYmOo/edit?usp=sharing
@@ -77,3 +96,6 @@
     - `conservative-select` updated
 - Aug. 29 : https://docs.google.com/spreadsheets/d/19Z5tAwMEyiTrD0vZQGp3bEbgZLo7kxWdM9HfQvSGZ_c/edit?usp=sharing
     - `codegen` updated
+- Sep. 10 : https://drive.google.com/open?id=1y3styLx67tlYjey2hyi1LVBgSNHT1nxmG9Y2jpFdCpI
+    - `SelDag(FREEZE->CopyFromReg+CopyToReg)` added
+    - `LU(Loop Unswitching only)` added
