@@ -83,6 +83,9 @@
 
 #### Single File Benchmark, Object File Size : 
 - Sep. 6 : https://docs.google.com/spreadsheets/d/1fxZHy7R5QiPuQ_QcDcFqxk_baMXRtGcKdG4RRGQYmOo/edit?usp=sharing
+- Sep. 12 : https://docs.google.com/spreadsheets/d/10o1mMCI6AQ_I2_dN9I63SdQncg_LriuBdcxr4pH-29U/edit?usp=sharing
+    - `SelDag(FREEZE->CopyFromReg+CopyToReg)` added
+    - `LU(Loop Unswitching only)` added
 
 #### SPEC2006, Compilation time : 
 - ~~Aug. 25~~ : https://docs.google.com/spreadsheets/d/1UWLBr4hTOvSxeqSknPfLGR8cavMShpZIvg_t_3DQyiE/edit?usp=sharing
