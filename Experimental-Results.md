@@ -31,6 +31,8 @@
     - `SelDag(FREEZE->CopyFromReg+CopyToReg)` added
     - `LU(Loop Unswitching only)` added
     - I think this result is somewhat abnormal.. I'll rerun other branches again (base, LU+select, ...)
+- Sep. 13 : https://docs.google.com/spreadsheets/d/1M10vzNdbGRs-gMRSPaznn0A7-RCpDZ0op49TFWYs_4Y/edit?usp=sharing
+    - Estimated memory usage for every 0.05 sec (previously it was 0.5 sec)
 
 #### Single File Benchmark, Object File Size : 
 - Sep. 6 : https://docs.google.com/spreadsheets/d/1QfNRInKdQ3PooP6k4F1bYZTdFl88Af9wzlc1GebnVvo/edit?usp=sharing
@@ -80,6 +82,8 @@
 - Sep. 10 : https://drive.google.com/open?id=1Kfn4xbLLQN6vf3T3dxtLpkxHgsGD2qM6l5wgPs_8PSg
     - `SelDag(FREEZE->CopyFromReg+CopyToReg)` added
     - `LU(Loop Unswitching only)` added
+- Sep. 13 : https://docs.google.com/spreadsheets/d/1tMDEaBVy_fj-IL8DdRDtM8H_a8ZalKGc93fqGku97zI/edit?usp=sharing
+    - Estimated memory usage for every 0.05 sec (previously it was 0.5 sec)
 
 #### Single File Benchmark, Object File Size : 
 - Sep. 6 : https://docs.google.com/spreadsheets/d/1fxZHy7R5QiPuQ_QcDcFqxk_baMXRtGcKdG4RRGQYmOo/edit?usp=sharing
