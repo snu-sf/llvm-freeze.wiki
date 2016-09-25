@@ -20,4 +20,4 @@ Why `undef` is not something like a hidden numerical number?
 
 #### Experimental Results
 
-Goto [Experimental Results] (https://github.com/snu-sf/llvm-freeze/wiki/Experimental-Results)
+Goto [Experimental Results] (https://github.com/snu-sf/llvm-freeze/wiki/Experimental-Results) - I moved the page into my personal Google Docs (because this repo can be accessed from Google search)
